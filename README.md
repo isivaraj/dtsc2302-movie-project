@@ -1,2 +1,4 @@
-# dtsc2302-movie-project
-Analyzing relationships between movie budgets, audience ratings, and box office revenue.
+# DTSC 2302 Movie Project
+Predicting reported movie revenue and audience rating using production budget.
+
+Run `python -m pip install pandas numpy matplotlib scikit-learn` then `python movie_analysis.py` from this folder. The script uses the supplied 62-row CSV, creates five exploratory figures, two residual plots, and cross-validated metrics. No API key is required. The dataset is a historical snapshot attributed to TMDB's popular movies and movie details endpoints; collection date and individual values need verification. Do not interpret these as independently verified box-office totals. See https://developer.themoviedb.org/reference/movie-popular-list and https://developer.themoviedb.org/reference/movie-details. Review TMDB terms before redistributing the dataset. Models are exploratory, not deployment-ready.
