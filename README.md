@@ -1,4 +1,47 @@
-# DTSC 2302 Movie Project
-Predicting reported movie revenue and audience rating using production budget.
 
-Run `python -m pip install pandas numpy matplotlib scikit-learn` then `python movie_analysis.py` from this folder. The script uses the supplied 62-row CSV, creates five exploratory figures, two residual plots, and cross-validated metrics. No API key is required. The dataset is a historical snapshot attributed to TMDB's popular movies and movie details endpoints; collection date and individual values need verification. Do not interpret these as independently verified box-office totals. See https://developer.themoviedb.org/reference/movie-popular-list and https://developer.themoviedb.org/reference/movie-details. Review TMDB terms before redistributing the dataset. Models are exploratory, not deployment-ready.
+# DTSC 2302 Movie Project
+
+## What Makes a Movie Successful?
+
+Analyzing the relationships between movie production budgets, box office revenue, and audience ratings.
+
+### Group Members
+- Iniya Sivaraj
+- Yana Verma
+
+### Dataset
+The project analyzes 62 movies using a cleaned dataset attributed to The Movie Database (TMDB).
+
+### Models
+- Mean Prediction Baseline
+- Linear Regression
+- Decision Tree Regression
+- Random Forest Regression
+
+### How to Run
+
+Open the terminal inside the downloaded repository and run:
+
+```bash
+cd DTSC2302_Analysis_Files
+python3 -m pip install -r requirements.txt
+python3 movie_analysis.py
+```
+
+The analysis generates exploratory visualizations, model evaluation metrics, and residual plots.
+
+No API key is required.
+
+### Key Findings
+- Budget and revenue correlation: 0.763
+- Budget and audience rating correlation: 0.377
+- Linear regression achieved the highest R² for both prediction tasks.
+- Production budget is more useful for predicting revenue than audience ratings.
+
+### Limitations
+The dataset contains only 62 movies and may not represent the entire film industry. Original data values and collection dates require further verification. Correlation does not imply causation.
+
+### Course
+DTSC 2302: Modeling and Society
+University of North Carolina at Charlotte
+Fall 2026
